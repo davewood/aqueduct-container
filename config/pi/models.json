@@ -6,7 +6,7 @@
       "api": "openai-completions",
       "apiKey": "$AQUEDUCT_API_KEY",
       "models": [
-        { "id": "Qwen3.8-Flash-Next" }
+        { "id": "Mistral-5-Nano" }
       ]
     }
   }
